@@ -1,6 +1,10 @@
+//This code was NOT written by AI
+
 import java.util.Scanner;
 public class Stickman
 {
+    static Scanner sc=new Scanner (System.in);
+    static boolean end=false;
     void hi() throws InterruptedException
     {
         blank(30);
@@ -2644,7 +2648,30 @@ public class Stickman
         """;
         blank(30);
         System.out.println(s);
+    }
+    void ch() throws InterruptedException
+    {
         
+    }
+    void walk() throws InterruptedException
+    {
+        
+    }
+    void jump() throws InterruptedException
+    {
+        
+    }
+    void dance() throws InterruptedException
+    {
+        
+    }
+    void bye1() throws InterruptedException
+    {
+        bye2();
+    }
+    void bye2() throws InterruptedException
+    {
+        System.exit(0);
     }
     void hi2()
     {
@@ -2672,5 +2699,29 @@ public class Stickman
         Stickman ob=new Stickman();
         System.out.println("Start:");
         ob.hi();
+        String choice=sc.nextLine().trim();
+        while(!end)
+        {
+            if (choice.equals("1"))
+            {
+                ob.walk();
+                ob.ch();
+            }
+            else if (choice.equals("2"))
+            {
+                ob.jump();
+                ob.ch();
+            }
+            else if (choice.equals("3"))
+            {
+                ob.dance();
+                ob.ch();
+            }
+            else
+            {
+                ob.bye1();
+            }
+        }
+        
     }
 }
